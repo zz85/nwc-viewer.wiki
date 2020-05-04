@@ -10,3 +10,4 @@ code resources that deals with the noteworthycomposer format elsewhere on the in
 
 - https://github.com/nwsw/nwcplugin-api
 - https://github.com/Lleuad/nwc2ly
+- https://github.com/davdiv/nwctxt
