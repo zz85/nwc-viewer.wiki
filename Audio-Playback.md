@@ -4,3 +4,4 @@
 - https://github.com/zz85/fluidsynth-emscripten (not working yet)
 - https://github.com/rism-ch/midi-player
 - https://github.com/feross/timidity
+- https://github.com/hacklily/hackmidi
