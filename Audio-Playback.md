@@ -1,0 +1,6 @@
+- https://github.com/zz85/midiviz/blob/gh-pages/audio.js
+- https://github.com/zz85/wild-web-midi
+- https://github.com/zz85/jasmid
+- https://github.com/zz85/fluidsynth-emscripten (not working yet)
+- https://github.com/rism-ch/midi-player
+- https://github.com/feross/timidity
