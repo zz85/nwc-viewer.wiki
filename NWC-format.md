@@ -7,6 +7,8 @@ Online converters
 Nwc2xml really good converter written in C++
 - https://web.archive.org/web/20091027090631/http://geocities.com/juria90/nwc.html old windows
 - https://code.google.com/archive/p/nwc2xml/source
+- https://github.com/cuthbertLab/music21/blob/master/music21/noteworthy/binaryTranslate.py
+
 
 - https://github.com/leonoel/soldomi-nwc175
 - https://github.com/mzealey/nwc2xml
