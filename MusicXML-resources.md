@@ -1,0 +1,4 @@
+- https://github.com/saebekassebil/musicjson
+- https://github.com/grame-cncm/libmusicxml/blob/dev/web/src/converter.ts
+- https://www.npmjs.com/package/music-automaton
+- https://github.com/lukehorvat/musicxml-to-pcm
