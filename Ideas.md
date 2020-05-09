@@ -18,6 +18,10 @@ Edit
 - txt
 - mouse
 
+Process
+- Harmonic analysis
+- Transposing
+
 Others
 - visualization
 
