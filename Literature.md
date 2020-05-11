@@ -1,0 +1,4 @@
+- http://lilypond.org/doc/v2.19/Documentation/essay-big-page#long-literature-list
+- https://blog.dorico.com/2015/03/development-diary-part-10/
+- https://github.com/0xfe/vexflow/wiki/How-Formatting-Works
+- https://0xfe.blogspot.com/
