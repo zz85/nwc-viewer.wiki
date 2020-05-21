@@ -10,3 +10,4 @@ Interesting libraries
 - https://github.com/stephband/scribe
 - https://www.abcjs.net/
 - https://www.vexflow.com/
+- https://github.com/DDMAL/Neon
