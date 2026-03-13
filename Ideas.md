@@ -25,8 +25,12 @@ Process
 Others
 - visualization
 
-
 Moonshots
 - OMR
 - hand / gesture recognition
 - synthesizer
+
+Distributions
+- web-based
+- electronbun-based
+- api based (for embeding in websites)
