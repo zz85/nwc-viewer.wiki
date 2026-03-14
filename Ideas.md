@@ -34,3 +34,4 @@ Distributions
 - web-based
 - electronbun-based
 - api based (for embeding in websites)
+- browser extension (or tampermonkey) for viewing nwc/mid/musicxml on websites
